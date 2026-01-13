@@ -1,0 +1,159 @@
+/* ====== Global ====== */
+body {
+    font-family: "Henny Penny", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0;
+    background: linear-gradient(to bottom, #3E1F28, #683641, #C9B18A);
+}
+
+/* ====== HERO ====== */
+#hero {
+    background-image: url(img/hogwarts\ moving\ frame.webp);
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    color: #ffffff;
+}
+
+#hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#logo {
+    width: 100px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    padding: 6px 10px;
+}
+
+.highlight {
+    display: inline;
+    color: #E8D68A;
+    text-shadow: 0 2px 4px black;
+    border: none;
+}
+
+.highlight:hover { 
+    text-shadow: 0px 8px 10px rgba(234,210,141,0.6);
+}
+
+/* ====== GAME TEXT ====== */
+.game {
+    margin: 0;
+    color: #D7CFA1;
+    text-shadow: 10px black;
+}
+
+.desc {
+    text-shadow: 0 2px 4px black;
+    margin-top: 0;
+}
+
+.desc:hover {
+    font-size: 1.5em;
+    transition: 0.9s ease-out;
+    text-shadow: 0px 8px 10px rgba(234,210,141,0.6);
+}
+
+h2 {
+    margin: 0;
+    font-size: x-large;
+}
+
+h2:hover {
+    font-size: xx-large;
+    transition: 0.7s ease-out;
+    text-shadow: 0px 8px 10px rgba(234,210,141,0.6);
+}
+
+/* ====== BUTTON ====== */
+#play-btn {
+    padding: 6px 30px;
+    border-radius: 30px;
+    border: none;
+    margin-top: 10px;
+    font-family: "Henny Penny", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: x-large;
+    background: linear-gradient(to bottom,#022E53,#03568C,#15AAD9);
+    color: #DFF7FB;
+    box-shadow: 0 10px 20px #2e3242;
+}
+
+#play-btn:hover {
+    background: linear-gradient(to bottom, #044A7F, #0584C9, #5AD4F5);
+    box-shadow: 0 8px 8px rgba(21,170,217,0.6);
+    transition: 0.8s ease;
+    transform: translateY(-10px);
+}
+
+/* ====== CARDS ====== */
+.hat {
+    width: 150px;
+    height: 225px;
+    border: 3px solid #ffffff;
+    border-radius: 3%;
+    background-color: #E6C56E;
+    background-image: url(img/hat\ card.jpg);
+    background-size: cover;
+    background-position: center;
+    box-shadow: 20px 20px 25px #232630;
+    transition: 0.5s ease;
+}
+
+.gryffindor:hover {
+    background-image: url(img/gryffindor.jpeg);
+    box-shadow: 0 25px 10px #2e3242;
+    transform: translateY(-20px);
+}
+
+.hufflepuff:hover {
+    background-image: url(img/hufflepuff2.jpg);
+    box-shadow: 0 25px 10px #2e3242;
+    transform: translateY(-20px);
+}
+
+.ravenclaw:hover {
+    background-image: url(img/ravenclaw1.jpg);
+    box-shadow: 0 25px 10px #2e3242;
+    transform: translateY(-20px);
+}
+
+.slytherin:hover {
+    background-image: url(img/syltherin4.jpg);
+    box-shadow: 0 25px 10px #2e3242;
+    transform: translateY(-20px);
+}
+
+.cards {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+    margin-bottom: 200px;
+}
+
+/* ====== CONTAINER ====== */
+#ctn-sec {
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ====== HEADER ====== */
+#header {
+    display: block;
+    text-shadow: 0 0 20px black;
+    margin-bottom: 10px;
+}
+
+#header:hover {
+    font-size: 2.5em;
+    transition: 0.6s ease;
+}
